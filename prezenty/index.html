@@ -53,6 +53,12 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .tag.web{background:var(--blue);color:#fff}
 .tag.pc{background:#5b4a1a;color:#fff}
 .tag.free{background:#2f7a4f;color:#fff}
+.ph{margin:-18px -18px 0;aspect-ratio:4/3;background:#fff;border-radius:16px 16px 0 0;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.thumbs{display:flex;gap:6px}
+.thumbs button{padding:0;width:56px;height:56px;min-height:0;border-radius:10px;overflow:hidden;border:2px solid transparent;background:#fff}
+.thumbs button[aria-pressed=true]{border-color:var(--gold)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
 .dots i.tri{background:conic-gradient(#2f6fd6 0 33%,#2fae6a 0 66%,#8a4fd0 0)}
 .dots i.wh{background:#f4f4f0}
 .dots i.gr{background:#1f8a4c}
@@ -83,7 +89,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
  <div class="wrap hero">
   <div>
    <h1>Szybkie kręciołki i zawieszki dla wszystkich gości</h1>
-   <p class="lead">8 gotowych modeli z MakerWorld bez imion: kręcące się choinki, spinnery, gwiazdki‑fidgety i zawieszki. Każdy drukuje się w kilkanaście do kilkudziesięciu minut, więc 7 sztuk zdążysz przed 15:00.</p>
+   <p class="lead">8 gotowych modeli z MakerWorld bez imion: kręcące się choinki, spinnery, gwiazdki‑fidgety i zawieszki. Każdy drukuje się w kilkanaście do kilkudziesięciu minut, więc 7 sztuk zdążysz przed 15:00. Zdjęcia pochodzą od autorów modeli z MakerWorld; dotknij miniatury, żeby zobaczyć kolejne.</p>
    <div class="pick">
     <h3>Mój wybór na dziś</h3>
     <ol>
@@ -141,12 +147,12 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 const M=[
 {id:3468363,t:'spin',pl:'Choinka‑spinner',o:'Christmas Tree Fidget Spinner | Quick Print Toy',u:'https://makerworld.com/en/models/3468363-christmas-tree-fidget-spinner-quick-print-toy',d:'Choinka z gwiazdką, której środek kręci się jak spinner. Jeden kolor, bez AMS, 8 g. Najczęściej drukowany spinner z tych, które znalazłem.',one:'19 min',est:168,grp:'7 osób',pc:8846,c:1,prof:'P1S',fil:['tri','gr']},
 {id:3659568,t:'spin',pl:'7 różnych świątecznych spinnerów',o:'Christmas Fidget Spinners (Grinch, Snowman, Santa…)',u:'https://makerworld.com/en/models/3659568-christmas-fidget-spinners',d:'Osobne profile: bałwan, Mikołaj, piernik, renifer, rękawiczka, skarpeta i Grinch. To dokładnie 7 kształtów, więc każdy gość dostanie inny. Każdy jednokolorowy, 6–8 g.',one:'18–22 min',est:175,grp:'7 osób',pc:805,c:1,prof:'A1 mini',fil:['tri','wh']},
-{id:1990985,t:'spin',pl:'Płyta świątecznych spinnerów',o:'Christmas Fidget Spinners',u:'https://makerworld.com/en/models/1990985-christmas-fidget-spinners',d:'Autor przygotował płyty z wieloma spinnerami naraz. Według opisu 10 sztuk drukuje się w nieco ponad godzinę. To najszybsza droga do 7 prezentów, ale profil jest na X1C, więc na A1 policz trochę dłużej.',one:'płyta 1 h 10–1 h 25',est:100,grp:'płyta, ok. 10 szt.',pc:1106,c:1,prof:'X1C',fil:['tri','wh']},
-{id:1641520,t:'spin',pl:'Gwiazdka‑fidget, brelok',o:'Star-Shaped Fidget Keychain',u:'https://makerworld.com/en/models/1641520-star-shaped-fidget-keychain',d:'Gwiazda z ruchomymi ramionami do pstrykania, z dziurką na kółko do kluczy. Jeden kolor, 6 g. Bardzo popularna: ponad 22 tys. wydruków.',one:'18 min',est:161,grp:'7 osób',pc:22684,c:1,prof:'P1S',fil:['tri','wh']},
+{id:1990985,t:'spin',pl:'Płyta świątecznych spinnerów',o:'Christmas Fidget Spinners',u:'https://makerworld.com/en/models/1990985-christmas-fidget-spinners',d:'Autor przygotował płyty z wieloma spinnerami naraz. Według opisu 10 sztuk drukuje się w nieco ponad godzinę. To najszybsza droga do 7 prezentów, ale profil jest na X1C, więc na A1 policz trochę dłużej.',one:'płyta 1 h 10–1 h 25',est:100,grp:'płyta, ok. 10 szt.',pc:1106,n:2,c:1,prof:'X1C',fil:['tri','wh']},
+{id:1641520,t:'spin',pl:'Teleskopowa gwiazdka, brelok',o:'Star-Shaped Fidget Keychain',u:'https://makerworld.com/en/models/1641520-star-shaped-fidget-keychain',d:'Gwiazda z kilku warstw, które wysuwają się i chowają jak teleskop. Drukuje się od razu złożona, z uszkiem na kółko do kluczy. Jeden kolor, 6 g, ponad 22 tys. wydruków.',one:'18 min',est:161,grp:'7 osób',pc:22684,c:1,prof:'P1S',fil:['tri','wh']},
 {id:3444979,t:'orn',pl:'Zawieszki z obracanymi warstwami',o:'Christmas Fidget Ornaments',u:'https://makerworld.com/en/models/3444979-christmas-fidget-ornaments',d:'Dwie choinki i dwie gwiazdy, w których przekręca się zagnieżdżone warstwy. Drukują się od razu złożone, bez podpór. Jeden wydruk daje 4 zawieszki, na wstążkę albo sznurek.',one:'4 szt. w 1 h 1 min',est:132,grp:'8 szt.',pc:2559,c:1,prof:'A1 mini',fil:['tri','wh']},
 {id:833328,t:'orn',pl:'Składana czapka Mikołaja',o:'Collapsible Fidget Santa Hat – Christmas Ornament',u:'https://makerworld.com/en/models/833328-collapsible-fidget-santa-hat-christmas-ornament',d:'Czapka z teleskopowych pierścieni, którą się rozsuwa i składa. Zawieszka i fidget w jednym, 5,7 tys. polubień. Ma gotowy profil dla A1, ale dwa kolory: zamiast czerwieni weź zielony PETG albo Tri‑Color z białym.',one:'41 min',est:184,grp:'4 pary',pc:9476,c:2,prof:'A1',fil:['tri','wh']},
-{id:3601214,t:'orn',pl:'Mini zawieszki: choinka, bombka, śnieżynka',o:'Christmas Keychain Charms',u:'https://makerworld.com/en/models/3601214-christmas-keychain-charms',d:'Pięć małych płaskich wzorów do kluczy albo na choinkę. Nie kręcą się, ale to najszybsza opcja na dokładkę do spinnera.',one:'ok. 10 min',est:105,grp:'7 osób',pc:57,c:1,prof:'',fil:['wh','gr']},
-{id:812528,t:'orn',pl:'Spiralna choinka‑zawieszka',o:'Spiral Christmas Tree Ornament',u:'https://makerworld.com/en/models/812528-spiral-christmas-tree-ornament',d:'Drukowana jedną ścianką w trybie wazy, więc jedwab Tri‑Color mieni się na niej najładniej. 3 g na sztukę.',one:'29 min',est:136,grp:'4 pary',pc:1857,c:1,prof:'',fil:['tri']}
+{id:3601214,t:'orn',pl:'Mini zawieszki: choinka, bombka, śnieżynka',o:'Christmas Keychain Charms',u:'https://makerworld.com/en/models/3601214-christmas-keychain-charms',d:'Pięć małych zawieszek: choinka, prezent, bombka, śnieżynka i bałwanek, z uszkiem na kółko. Nie kręcą się, ale to najszybsza opcja na dokładkę do spinnera.',one:'ok. 10 min',est:105,grp:'7 osób',pc:57,c:1,prof:'P2S',fil:['wh','gr']},
+{id:812528,t:'orn',pl:'Spiralny sopel na choinkę',o:'Spiral Christmas Tree Ornament',u:'https://makerworld.com/en/models/812528-spiral-christmas-tree-ornament',d:'Wydłużona, skręcona bombka‑sopel. Drukuje się jedną ścianką w trybie wazy, więc jedwab Tri‑Color mieni się na niej najładniej. Główkę z uszkiem wciska się bez kleju. 3 g na sztukę.',one:'29 min',est:136,grp:'4 pary',pc:1857,c:1,prof:'P1S',fil:['tri']}
 ];
 const LIM=240;
 const fmt=m=>{const h=Math.floor(m/60),r=m%60;return h?(r?`${h} h ${r} min`:`${h} h`):`${r} min`};
@@ -159,6 +165,8 @@ document.getElementById('chart').innerHTML=[...M].sort((a,b)=>a.est-b.est).map(m
 const grid=document.getElementById('grid');
 const render=()=>{
  grid.innerHTML=M.filter(show).map(m=>`<article class="card${picked.has(m.id)?' on':''}">
+ <div class="ph"><img id="ph-${m.id}" src="img/${m.id}-0.jpg" alt="Zdjęcie modelu ${m.pl} z MakerWorld" loading="lazy"></div>
+ <div class="thumbs">${[...Array(m.n||3).keys()].map(i=>`<button data-ph="${m.id}" data-i="${i}" aria-pressed="${i===0}" aria-label="Zdjęcie ${i+1}"><img src="img/${m.id}-${i}.jpg" alt="" loading="lazy"></button>`).join('')}</div>
  <div class="top"><div><h3>${m.pl}</h3><p class="orig">${m.o}</p></div><div class="dots" title="Polecany filament: ${m.fil.map(f=>filName[f]).join(' albo ')}">${m.fil.map(f=>`<i class="${f}"></i>`).join('')}</div></div>
  <p class="desc">${m.d}</p>
  <div class="stats"><div class="stat"><b>${m.one}</b><span>1 szt. (profil autora)</span></div><div class="stat"><b>ok. ${fmt(m.est)}</b><span>${m.grp.startsWith('płyta')?m.grp:'dla '+m.grp}</span></div></div>
@@ -170,7 +178,7 @@ const render=()=>{
  fill.style.width=Math.min(100,tot/LIM*100)+'%';fill.classList.toggle('over',tot>LIM);
  document.getElementById('sum').textContent=n?`Wybrane: ${n} · łącznie ok. ${fmt(tot)} druku · ${tot<=LIM?'zostaje '+fmt(LIM-tot)+' z 4 h':'za dużo o '+fmt(tot-LIM)+', wybierz mniej'}`:'Nic nie wybrano. Zaznacz modele przyciskiem „Wybieram”.';
 };
-grid.addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;const id=+b.dataset.id;picked.has(id)?picked.delete(id):picked.add(id);try{localStorage.setItem('wig-fid',JSON.stringify([...picked]))}catch(e){}render();document.getElementById('pick-'+id)?.focus()});
+grid.addEventListener('click',e=>{const t=e.target.closest('button[data-ph]');if(t){document.getElementById('ph-'+t.dataset.ph).src=`img/${t.dataset.ph}-${t.dataset.i}.jpg`;for(const x of t.parentNode.children)x.setAttribute('aria-pressed',x===t);return}const b=e.target.closest('button[data-id]');if(!b)return;const id=+b.dataset.id;picked.has(id)?picked.delete(id):picked.add(id);try{localStorage.setItem('wig-fid',JSON.stringify([...picked]))}catch(e){}render();document.getElementById('pick-'+id)?.focus()});
 document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;for(const x of document.querySelectorAll('#filters button'))x.setAttribute('aria-pressed',x===b);render()});
 render();
 }
