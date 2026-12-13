@@ -4,202 +4,164 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wigilijne wydruki dla gości</title>
-<meta name="claude:search" content="Katalog 18 pomysłów na małe prezenty z drukarki 3D na wigilię ze znajomymi: breloki z imionami, zawieszki, wizytówki na stół, figurki. Każdy pomysł ma ilustrację, szacowany czas druku na Bambu Lab A1 dla 7 osób lub 4 par i potrzebny filament. Można zaznaczać ulubione, a strona sumuje czas druku względem 5-godzinnego limitu. Świąteczna, ciemnozielona strona z kartami.">
+<meta name="claude:search" content="Wybór 14 gotowych świątecznych modeli z MakerWorld do wydrukowania na Bambu Lab A1 przed wigilią ze znajomymi: breloki z imionami, zawieszki na choinkę, ozdoby ze wstążką wkładaną podczas pauzy. Przy każdym linki, czas z profilu druku, szacunek dla 7 osób lub 4 par, liczba wydruków i sposób wpisania imienia. Można zaznaczać modele, a strona sumuje czas względem 4 godzin. Świąteczna, ciemnozielona strona z wykresem czasu i kartami.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;600&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#0d3326;--bg2:#124230;--card:#174d39;--ink:#f6f4ec;--sub:#bcd3c6;--red:#e2353b;--gold:#f2c14e;--line:#2a654d}
+:root{color-scheme:dark;--bg:#0d3326;--bg2:#124230;--card:#174d39;--ink:#f6f4ec;--sub:#bcd3c6;--red:#e2353b;--gold:#f2c14e;--line:#2a654d;--blue:#2b5d8a}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
 .band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 h1,h2,h3{font-family:Fredoka,Inter,sans-serif;font-weight:600;line-height:1.05;margin:0}
 h1{font-size:clamp(32px,5.5vw,52px)}
-h2{font-size:clamp(26px,3.5vw,36px);margin-bottom:18px}
-h3{font-size:20px;line-height:1.2}
+h2{font-size:clamp(24px,3.2vw,34px);margin-bottom:16px}
+h3{font-size:19px;line-height:1.2}
 p{margin:0}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:center}
+a{color:var(--gold)}
+.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:start}
 .lead{color:var(--sub);font-size:17px;max-width:60ch;margin-top:16px}
-.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.fact{background:var(--bg2);border-radius:14px;padding:10px 14px}
-.fact b{display:block;font:600 24px Fredoka,Inter,sans-serif;color:var(--gold)}
-.fact span{font-size:14px;color:var(--sub)}
-.plate svg{width:100%;height:auto;display:block}
-.cap{font-size:14px;color:var(--sub);margin-top:8px}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.note{font-size:14px;color:var(--sub);margin-top:10px}
+.chart{background:var(--bg2);border-radius:18px;padding:18px}
+.chart h3{margin-bottom:4px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5.2em;gap:10px;align-items:center;margin-top:8px;font-size:14px}
+.row span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{position:relative;height:22px;background:#0b2b20;border-radius:6px}
+.track i{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:var(--gold)}
+.track i.slow{background:#9a7420}
+.row em{font-style:normal;font-weight:600;text-align:right;white-space:nowrap}
+.limit{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--red)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
 button{font:600 15px Inter,sans-serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
 button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px}
-.card{background:var(--card);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;border:2px solid transparent}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:var(--card);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px;border:2px solid transparent}
 .card.on{border-color:var(--gold)}
-.pic{background:radial-gradient(circle at 50% 40%,#1f6247,#123d2d);aspect-ratio:200/140}
-.pic svg{width:100%;height:100%;display:block}
-.body{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
-.num{color:var(--gold);font:600 14px Fredoka,Inter,sans-serif}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.orig{font-size:13px;color:var(--sub)}
+.dots{display:flex;gap:4px;flex:none;padding-top:3px}
+.dots i{width:18px;height:18px;border-radius:50%;border:2px solid rgba(255,255,255,.35)}
 .desc{color:var(--sub);font-size:15px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.stat{background:var(--bg2);border-radius:10px;padding:8px 10px}
+.stat b{display:block;font:600 18px Fredoka,Inter,sans-serif}
+.stat span{font-size:13px;color:var(--sub)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
 .tag{font-size:13px;background:var(--bg2);border-radius:8px;padding:4px 8px;color:var(--sub)}
-.tag.time{color:var(--ink);font-weight:600}
-.tag.me{background:var(--red);color:#fff}
-.tag.mw{background:#2b5d8a;color:#fff}
-.tag.slow{background:#7a5a12;color:#fff}
-.pick{width:100%;border-radius:12px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
-.step{background:var(--bg2);border-radius:16px;padding:18px}
-.step b{font:600 34px Fredoka,Inter,sans-serif;color:var(--gold);display:block;line-height:1}
-.step h3{margin:8px 0 6px}
-.step p{color:var(--sub);font-size:15px}
-.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 28px;margin-top:22px;color:var(--sub);font-size:15px}
-.tips p b{color:var(--ink)}
+.tag.rib{background:var(--red);color:#fff}
+.tag.web{background:var(--blue);color:#fff}
+.tag.pc{background:#5b4a1a;color:#fff}
+.tag.free{background:#2f7a4f;color:#fff}
+.acts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:auto}
+.acts a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--gold);color:#10271e;font-weight:600;text-decoration:none;text-align:center;padding:6px 10px}
+.acts button{border-radius:12px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.how div{background:var(--bg2);border-radius:16px;padding:18px}
+.how h3{margin-bottom:6px}
+.how p{color:var(--sub);font-size:15px}
+.skip{margin-top:18px;color:var(--sub);font-size:15px}
 .bar{position:fixed;left:0;right:0;bottom:0;background:#08241b;border-top:1px solid var(--line);padding:12px max(5vw,16px) calc(12px + env(safe-area-inset-bottom,0px))}
 .bar .wrap{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
 .meter{flex:1 1 200px;height:12px;background:var(--bg2);border-radius:99px;overflow:hidden}
 .meter i{display:block;height:100%;width:0;background:var(--gold);border-radius:99px}
 .meter i.over{background:var(--red)}
 #sum{font-size:15px}
-.defs{position:absolute;width:0;height:0}
-@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr) 5.2em;gap:2px 10px;margin-top:10px}.row span{grid-column:1/-1}}
 @media(prefers-reduced-motion:no-preference){.meter i{transition:width .3s}}
 </style>
 </head>
 <body>
-<svg class="defs" aria-hidden="true"><defs>
-<linearGradient id="silk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6fe0"/><stop offset=".5" stop-color="#17b39a"/><stop offset="1" stop-color="#8a3fd1"/></linearGradient>
-<linearGradient id="wpla" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dcdfd8"/></linearGradient>
-<linearGradient id="petg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3cc46a"/><stop offset="1" stop-color="#14773a"/></linearGradient>
-<pattern id="pei" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#2c2820"/><circle cx="3" cy="3" r="1" fill="#3b3529"/></pattern>
-</defs></svg>
-
 <header class="band">
  <div class="wrap hero">
   <div>
-   <h1>Co wydrukować gościom na wigilię</h1>
-   <p class="lead">18 małych prezentów na Bambu A1 z Twoich filamentów: białego PLA, jedwabnego Tri‑Color i zielonego PETG. Przy każdym podaję czas druku wszystkich sztuk naraz. Zaznacz, co Ci się podoba, a pasek na dole zsumuje czas.</p>
-   <div class="facts">
-    <div class="fact"><b>7 osób</b><span>albo 4 pary</span></div>
-    <div class="fact"><b>~4 h</b><span>realnie na druk z 5 h</span></div>
-    <div class="fact"><b>1 płyta</b><span>wszystkie sztuki naraz</span></div>
-   </div>
+   <h1>Gotowe modele z MakerWorld na dzisiejszą wigilię</h1>
+   <p class="lead">14 istniejących projektów, które da się wydrukować na A1 przed przyjściem gości: breloki z imionami, zawieszki na choinkę i ozdoby ze wstążką wkładaną podczas pauzy. Każdy otworzysz na MakerWorld i wydrukujesz prosto z Bambu Handy.</p>
+   <p class="note">Czas „1 szt.” pochodzi z profilu druku na MakerWorld. Czas dla 7 osób albo 4 par to mój szacunek przy druku wszystkich sztuk naraz. Kolorowe kropki to kolory z profilu autora, a w Handy przypiszesz do nich swoje filamenty.</p>
   </div>
-  <div class="plate">
-   <svg id="plate" viewBox="0 0 400 300" role="img" aria-label="Płyta drukarki z siedmioma brelokami z imionami"></svg>
-   <p class="cap">Tak wygląda płyta A1 z 7 brelokami z imionami (pomysł 1): ok. 1 h 10 min. Imiona są przykładowe.</p>
+  <div class="chart">
+   <h3>Ile potrwa druk dla wszystkich</h3>
+   <p class="note" style="margin-top:0">Czerwona linia to 4 godziny, czyli Twój czas z zapasem.</p>
+   <div id="chart"></div>
   </div>
  </div>
 </header>
 
 <main class="band" style="padding-top:0">
  <div class="wrap">
-  <h2>Pomysły</h2>
+  <h2>Modele</h2>
   <div class="filters" id="filters">
    <button id="f-all" data-f="all" aria-pressed="true">Wszystkie</button>
-   <button id="f-me" data-f="me" aria-pressed="false">Przygotuję plik z imionami</button>
-   <button id="f-fast" data-f="fast" aria-pressed="false">Do 1 godziny</button>
-   <button id="f-pairs" data-f="pairs" aria-pressed="false">Dla par</button>
+   <button id="f-fit" data-f="fit" aria-pressed="false">Mieszczą się w 4 h</button>
+   <button id="f-rib" data-f="rib" aria-pressed="false">Ze wstążką</button>
+   <button id="f-none" data-f="none" aria-pressed="false">Bez wpisywania imion</button>
    <button id="f-picked" data-f="picked" aria-pressed="false">Zaznaczone</button>
   </div>
   <div class="grid" id="grid"></div>
-  <p class="cap" style="margin-top:14px">Czasy są orientacyjne: A1, profil 0,20 mm, wszystkie sztuki na jednej płycie, razem z ok. 7‑minutowym startem drukarki (kalibracja). Kolor zmienia się najwyżej raz na wysokości warstwy, co dodaje kilka minut.</p>
+  <p class="skip">Odrzuciłem, bo nie zdążysz: bombkę z imieniem (2,5 h za sztukę), choinkę‑klikacz (4,5 h), renifera z kokardą (7 h), pudełko na kartę podarunkową (2 h za sztukę) i zawieszki‑pierniczki (ponad 3 h).</p>
  </div>
 </main>
 
 <section class="band" style="background:var(--bg2)">
  <div class="wrap">
-  <h2>Jak to zmieścić w 5 godzinach</h2>
-  <div class="steps">
-   <div class="step"><b>1</b><h3>Wybierz 1–2 pomysły</h3><p>Podaj imiona gości (albo pary). Przy żartobliwych brelokach także tytuły, np. „Szef karpia”.</p></div>
-   <div class="step"><b>2</b><h3>Ja przygotuję pliki</h3><p>Model z imionami plus gotowy plik .gcode.3mf dla A1, ok. 15–20 minut. Gotowce z MakerWorld drukujesz prosto z Bambu Handy.</p></div>
-   <div class="step"><b>3</b><h3>Jeden wydruk na płytę</h3><p>Wszystkie sztuki naraz. Najpierw rzecz potrzebna na imprezę (zawieszki na kieliszki, wizytówki), potem upominki.</p></div>
-  </div>
-  <div class="tips">
-   <p><b>PETG drukuj osobno.</b> Nie łącz go z PLA w jednym modelu, bo te dwa materiały słabo się ze sobą kleją. Profil: Generic PETG, płyta Textured PEI.</p>
-   <p><b>Dwa kolory? Zmiana na wysokości.</b> Podstawa w jednym kolorze, a od pewnej warstwy drugi kolor (np. napis). To tylko jedna zmiana w AMS lite, więc prawie nie wydłuża druku.</p>
-   <p><b>Tri‑Color najlepiej na wierzchu.</b> Jedwab mieni się na górnych powierzchniach i krawędziach. Białe napisy na nim dobrze widać.</p>
-   <p><b>Zostaw zapas.</b> Gdyby pierwsza warstwa się nie przykleiła, przyda się czas na drugą próbę. Dlatego liczę ok. 4 h druku z Twoich 5 h.</p>
+  <h2>Jak to wydrukować z telefonu</h2>
+  <div class="how">
+   <div><h3>Bez imion: od razu z Handy</h3><p>W Bambu Handy otwórz zakładkę z modelami MakerWorld, wyszukaj tytuł (oryginalny, po angielsku), wybierz profil dla A1 i „Print”. Przypisz kolory modelu do slotów AMS lite: białe PLA i Tri‑Color.</p></div>
+   <div><h3>Z imionami: przycisk „Customize”</h3><p>Modele oznaczone „Imię w przeglądarce” mają na MakerWorld przycisk Customize. Wpisujesz imię na stronie, a gotowy model drukujesz. Działa w przeglądarce w telefonie.</p></div>
+   <div><h3>Z imionami: Bambu Studio</h3><p>Przy modelach oznaczonych „Imię w Bambu Studio” zmieniasz tekst narzędziem Text na komputerze. Jeśli nie masz komputera pod ręką, wybierz model bez imion albo z Customize.</p></div>
+   <div><h3>Wstążka i pauza</h3><p>Drukarka zatrzyma się na ustawionej warstwie. Kładziesz wstążkę (w opisie autora: ok. 12 mm szerokości) w rowek, czasem z kropką kleju, i wznawiasz druk w Handy. Kolejne warstwy zamykają wstążkę w środku.</p></div>
   </div>
  </div>
 </section>
 
 <div class="bar" aria-live="polite">
  <div class="wrap">
-  <span id="sum">Nic nie wybrano. Zaznacz pomysły przyciskiem „Wybieram”.</span>
+  <span id="sum">Nic nie wybrano. Zaznacz modele przyciskiem „Wybieram”.</span>
   <div class="meter" title="Czas druku na tle 4 godzin"><i id="fill"></i></div>
  </div>
 </div>
 
 <script>
 {
-const S='url(#silk)',W='url(#wpla)',G='url(#petg)';
-const sh='<ellipse cx="100" cy="124" rx="70" ry="7" fill="rgba(0,0,0,.28)"/>';
-const ring=(x,y)=>`<circle cx="${x}" cy="${y}" r="15" fill="none" stroke="#c8ccd2" stroke-width="4"/>`;
-const hole=(x,y,r=6)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#164a37"/>`;
-const tx=(x,y,s,t,f='#f8f8f3',w=600)=>`<text x="${x}" y="${y}" font-family="Fredoka,Inter,sans-serif" font-weight="${w}" font-size="${s}" fill="${f}" text-anchor="middle">${t}</text>`;
-const flake=(cx,cy,r,col,wd)=>{let s='';for(let i=0;i<6;i++){s+=`<g transform="rotate(${i*60} ${cx} ${cy})" stroke="${col}" stroke-width="${wd}" stroke-linecap="round"><line x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy-r}"/><line x1="${cx}" y1="${cy-r*.55}" x2="${cx-r*.28}" y2="${cy-r*.78}"/><line x1="${cx}" y1="${cy-r*.55}" x2="${cx+r*.28}" y2="${cy-r*.78}"/></g>`}return s};
-const star=(cx,cy,R,r)=>{let p=[];for(let i=0;i<10;i++){const a=Math.PI/5*i-Math.PI/2,q=i%2?r:R;p.push((cx+q*Math.cos(a)).toFixed(1)+','+(cy+q*Math.sin(a)).toFixed(1))}return p.join(' ')};
-const pics={
-key:()=>sh+`<rect x="34" y="44" width="140" height="58" rx="18" fill="${S}"/>`+hole(54,73)+ring(40,60)+tx(116,84,30,'Ania'),
-carp:()=>sh+`<path d="M150 72 L186 44 L180 72 L186 100 Z" fill="${S}"/><ellipse cx="96" cy="72" rx="62" ry="34" fill="${S}"/><path d="M86 40 Q104 22 122 42" fill="${S}"/><path d="M76 60 q8 8 0 16 M96 56 q9 10 0 22 M116 58 q8 9 0 18" stroke="#fff" stroke-opacity=".45" stroke-width="3" fill="none"/>`+hole(46,64,5)+`<circle cx="60" cy="72" r="5" fill="#fff"/><circle cx="61" cy="72" r="2.4" fill="#123"/>`+tx(102,104,15,'Szymon'),
-place:()=>sh+`<polygon points="28,104 172,104 162,120 38,120" fill="#cfd3cc"/><rect x="36" y="40" width="128" height="66" rx="8" fill="${W}"/>`+tx(100,84,30,'Kasia',S)+flake(150,54,9,S,2.5),
-orn:()=>`<line x1="100" y1="6" x2="100" y2="22" stroke="#d9c38a" stroke-width="2"/><polygon points="${star(100,74,56,25)}" fill="${W}"/>`+hole(100,30,5)+tx(100,84,17,'Marek',S),
-flake:()=>flake(100,70,52,'#f7f7f2',7)+`<circle cx="100" cy="70" r="9" fill="#f7f7f2"/>`+hole(100,14,4),
-hearts:()=>`<path d="M92 118 C34 84 32 30 66 30 C82 30 92 42 92 52 L84 66 L94 78 Z" fill="${S}"/><path d="M108 118 C166 84 168 30 134 30 C118 30 108 42 108 52 L100 66 L110 78 Z" fill="${W}"/>`+hole(64,46,5)+hole(136,46,5)+tx(68,88,26,'A')+tx(132,88,26,'M',S),
-token:()=>sh+`<rect x="100" y="60" width="64" height="30" rx="12" fill="${S}"/>`+hole(150,75,6)+`<circle cx="82" cy="75" r="40" fill="${S}"/><circle cx="82" cy="75" r="33" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>`+tx(82,82,20,'Ola'),
-title:()=>sh+`<rect x="22" y="38" width="160" height="70" rx="18" fill="${S}"/>`+hole(40,73)+tx(110,70,21,'Szef karpia')+tx(110,94,15,'Piotr','#e9f2ee',500),
-glass:()=>`<path d="M68 12 Q66 62 100 70 Q134 62 132 12 Z" fill="#cfe9f5" fill-opacity=".35" stroke="#e8f6fb" stroke-width="2"/><path d="M76 34 Q78 60 100 64 Q122 60 124 34 Z" fill="#9b1c2c" opacity=".85"/><line x1="100" y1="70" x2="100" y2="122" stroke="#e8f6fb" stroke-width="4"/><ellipse cx="100" cy="124" rx="30" ry="6" fill="#e8f6fb" fill-opacity=".6"/><path d="M90 92 A13 13 0 1 0 110 92" fill="none" stroke="${S}" stroke-width="6" stroke-linecap="round"/><line x1="100" y1="106" x2="128" y2="112" stroke="#c8ccd2" stroke-width="2"/><circle cx="138" cy="114" r="14" fill="${S}"/>`+tx(138,120,16,'K'),
-tree:()=>sh+`<polygon points="100,16 150,112 50,112" fill="${G}"/><polygon points="100,16 112,112 88,112" fill="#0f5a2b" opacity=".75"/><polygon points="${star(100,18,13,5.5)}" fill="${S}"/><rect x="90" y="112" width="20" height="10" fill="#14773a"/><circle cx="84" cy="84" r="4" fill="#f2c14e"/><circle cx="118" cy="70" r="4" fill="#e2353b"/><circle cx="108" cy="98" r="4" fill="#f7f7f2"/>`,
-book:()=>`<rect x="78" y="10" width="44" height="122" rx="6" fill="${W}"/>`+hole(100,22,4)+`<path d="M100 22 Q92 6 86 0" stroke="#e2353b" stroke-width="2" fill="none"/><text x="100" y="80" transform="rotate(-90 100 80)" font-family="Fredoka,Inter,sans-serif" font-weight="600" font-size="22" fill="${S}" text-anchor="middle" dy="8">Zosia</text>`,
-coaster:()=>`<ellipse cx="100" cy="86" rx="80" ry="40" fill="#bfc3bc"/><ellipse cx="100" cy="80" rx="80" ry="40" fill="${W}"/><g transform="translate(0 80) scale(1 .5) translate(0 -80)">${flake(100,80,44,S,6)}</g>`,
-caps:()=>sh+`<path d="M100 20 C138 20 150 62 150 74 L50 74 C50 62 62 20 100 20 Z" fill="${S}"/><path d="M50 78 L150 78 C150 104 128 120 100 120 C72 120 50 104 50 78 Z" fill="${W}"/><rect x="118" y="58" width="62" height="20" rx="3" fill="#fbf3dc" transform="rotate(-14 118 58)"/>`+tx(148,64,11,'Wróżba 2027','#7a5a12',600).replace('<text','<text transform="rotate(-14 148 64)"'),
-flexi:()=>{let s=sh;const n=8;for(let i=0;i<n;i++){const x=40+i*16,y=70+Math.sin(i*.9)*14,r=22-i*1.6;s+=`<ellipse cx="${x}" cy="${y}" rx="${r*.55}" ry="${r}" fill="${S}" stroke="#0d3326" stroke-width="2"/>`}return s+`<path d="M168 66 L192 44 L192 96 Z" fill="${S}"/><circle cx="36" cy="62" r="4" fill="#fff"/>`},
-opener:()=>sh+`<path d="M30 52 Q30 36 46 36 L150 36 Q176 36 176 72 Q176 108 150 108 L46 108 Q30 108 30 92 Z" fill="${G}"/><path d="M120 56 L156 56 Q162 72 156 88 L120 88 Q132 72 120 56 Z" fill="#164a37"/>`+hole(48,72,7)+tx(84,80,15,'PROSIT','#eafbe9'),
-stand:()=>sh+`<rect x="80" y="22" width="56" height="96" rx="8" fill="#22272b" transform="rotate(14 108 70)"/><rect x="86" y="30" width="44" height="78" rx="4" fill="#3d6a8a" transform="rotate(14 108 70)"/><polygon points="52,120 150,120 150,110 78,110 66,60 54,60" fill="${W}"/><polygon points="122,110 150,110 150,96 140,96 136,104 122,104" fill="${S}"/>`,
-pierog:()=>sh+`<path d="M32 98 Q100 -6 168 98 Z" fill="${W}"/>`+Array.from({length:9},(_,i)=>`<circle cx="${40+i*15}" cy="98" r="7" fill="#e6e7e0"/>`).join('')+`<circle cx="84" cy="66" r="4" fill="#1d2a24"/><circle cx="116" cy="66" r="4" fill="#1d2a24"/><path d="M90 78 Q100 88 110 78" stroke="#1d2a24" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="74" cy="76" r="5" fill="#f3a9b5"/><circle cx="126" cy="76" r="5" fill="#f3a9b5"/>`+hole(100,30,5),
-snow:()=>sh+`<circle cx="100" cy="94" r="30" fill="${W}"/><circle cx="100" cy="52" r="22" fill="${W}"/><rect x="82" y="18" width="36" height="18" rx="3" fill="${S}"/><rect x="74" y="34" width="52" height="6" rx="3" fill="${S}"/><path d="M80 70 Q100 80 120 70 L122 78 Q100 88 78 78 Z" fill="${S}"/><rect x="112" y="76" width="9" height="22" rx="3" fill="${S}"/><circle cx="92" cy="50" r="3" fill="#1d2a24"/><circle cx="108" cy="50" r="3" fill="#1d2a24"/><polygon points="100,55 116,59 100,61" fill="#f08a24"/><circle cx="100" cy="92" r="3" fill="#1d2a24"/><circle cx="100" cy="104" r="3" fill="#1d2a24"/>`+hole(100,26,4)
-};
-const ideas=[
-{p:'key',t:'Brelok z imieniem',d:'Klasyk, który zawsze się sprawdza. Podstawa z jedwabnego Tri‑Color, białe wypukłe imię, otwór na kółko.',m:70,who:'7 osób',mat:'Tri‑Color + białe',src:'me'},
-{p:'carp',t:'Karp wigilijny z imieniem',d:'Rybka‑brelok. Jedwab mieni się jak łuski, a karp na wigilii zawsze rozbawi gości.',m:65,who:'7 osób',mat:'Tri‑Color + białe',src:'me'},
-{p:'glass',t:'Zawieszki na kieliszki',d:'Kółko na nóżkę kieliszka z literą albo imieniem. Przyda się już dziś wieczorem, a potem zostaje jako pamiątka.',m:30,who:'7 osób',mat:'Tri‑Color + białe',src:'me'},
-{p:'place',t:'Wizytówki na stół',d:'Stojąca tabliczka z imieniem przy talerzu. Pełni rolę winietki, a goście zabiorą ją do domu.',m:80,who:'7 osób',mat:'białe + Tri‑Color',src:'me'},
-{p:'title',t:'Brelok z żartobliwym tytułem',d:'„Szef karpia”, „Król barszczu”, „Mistrz pierogów”, „Opłatkowy VIP”. Tytuł plus imię, każdy dostaje swój.',m:75,who:'7 osób',mat:'Tri‑Color + białe',src:'me'},
-{p:'hearts',t:'Połówki serca dla par',d:'Dwie połówki z inicjałami, które pasują do siebie jak puzzle. Każda osoba z pary nosi swoją.',m:60,who:'4 pary',mat:'Tri‑Color + białe',src:'me'},
-{p:'orn',t:'Gwiazdka na choinkę z imieniem',d:'Płaska zawieszka z imieniem w kolorze jedwabiu. Co roku przypomni o tej wigilii.',m:55,who:'7 osób',mat:'białe + Tri‑Color',src:'me'},
-{p:'flake',t:'Śnieżynki, każda inna',d:'Siedem różnych wzorów śnieżynek z białego PLA, jako zawieszka albo brelok. Bez imion, więc bardzo szybko.',m:40,who:'7 osób',mat:'białe',src:'me'},
-{p:'token',t:'Żeton do wózka z imieniem',d:'Brelok, który zastępuje monetę w wózku sklepowym. Praktyczny drobiazg na co dzień.',m:35,who:'7 osób',mat:'Tri‑Color + białe',src:'me'},
-{p:'pierog',t:'Uśmiechnięty pierożek',d:'Zabawny brelok‑pieróg z buźką i karbowanym brzegiem. Można dodać imię z tyłu.',m:60,who:'7 osób',mat:'białe',src:'me'},
-{p:'snow',t:'Bałwanek‑brelok',d:'Biały bałwanek, a czapka i szalik w kolorze jedwabiu dzięki zmianie koloru na wysokości.',m:70,who:'7 osób',mat:'białe + Tri‑Color',src:'me'},
-{p:'tree',t:'Mini choinka do złożenia',d:'Dwie płaskie części wsuwane na krzyż. Stoi na stole albo na biurku. Zielony PETG, gwiazdka osobno z jedwabiu.',m:65,who:'7 osób',mat:'zielony PETG (+ Tri‑Color)',src:'me'},
-{p:'book',t:'Zakładka do książki z imieniem',d:'Cienka i lekka, drukuje się bardzo szybko. Białe tło, imię w kolorze jedwabiu.',m:45,who:'7 osób',mat:'białe + Tri‑Color',src:'me'},
-{p:'coaster',t:'Podkładka pod kubek ze śnieżynką',d:'Duża i efektowna, ale 7 sztuk to już sporo czasu. Na styk, tylko jako jedyny wydruk.',m:160,who:'7 osób',mat:'białe + Tri‑Color',src:'me',slow:1},
-{p:'caps',t:'Kapsułka z wróżbą na 2027',d:'Odkręcane jajko z karteczką w środku: każdy losuje wróżbę. Wróżby możesz napisać ręcznie.',m:120,who:'7 osób',mat:'Tri‑Color + białe',src:'mw'},
-{p:'flexi',t:'Ruchoma rybka (flexi)',d:'Drukowana w całości, od razu się wygina. W jedwabiu Tri‑Color wygląda świetnie, ale 7 sztuk zajmuje dużo czasu.',m:180,who:'7 osób',mat:'Tri‑Color',src:'mw',slow:1},
-{p:'opener',t:'Otwieracz do butelek‑brelok',d:'Cały z plastiku, a PETG jest na to wystarczająco mocny. Żartobliwy i przydatny na imprezie.',m:70,who:'7 osób',mat:'zielony PETG',src:'mw'},
-{p:'stand',t:'Mini podstawka pod telefon',d:'Składana podstawka do kieszeni. Przydatna, ale najdłuższy z pomysłów.',m:170,who:'7 osób',mat:'białe lub Tri‑Color',src:'mw',slow:1}
+const M=[
+{id:3582210,pl:'Zawieszki z imionami: wersja na 7 imion',o:'Customizable Christmas Ornament AMS & NO AMS',u:'https://makerworld.com/en/models/3582210-customizable-christmas-ornament-ams-no-ams',d:'Autor przygotował gotowy profil dla A1 na dokładnie 7 imion na jednej płycie. Jest też wersja bez AMS ze zmianą koloru podczas pauzy.',one:'cała płyta 1 h 24 min',est:84,grp:'7 osób',pc:341,cols:['#343D3A','#1C774B','#CFA34B','#FFF4E2'],nm:'pc'},
+{id:3454333,pl:'Brelok z imieniem, świąteczny',o:'Personalized Christmas Name Keychain',u:'https://makerworld.com/en/models/3454333-personalized-christmas-name-keychain',d:'Najczęściej drukowany brelok z imieniem z tej listy. Dwa kolory, profil od razu dla A1, 5 g na sztukę.',one:'18 min',est:105,grp:'7 osób',pc:1273,cols:['#ED1836','#FFFDF8'],nm:'pc'},
+{id:2023066,pl:'Ozdoba ze wstążką i literami',o:'Ribbon Ornament',u:'https://makerworld.com/en/models/2023066-ribbon-ornament',d:'Literki‑koraliki z imieniem lub życzeniami na wstążce. Wstążkę wkłada się w trakcie pauzy (ok. 10–15 warstwy) z kropką kleju. Dokładnie ten patent, o który pytałeś.',one:'płyta 28–53 min',est:110,grp:'7 osób',pc:318,cols:['#FFFFFF','#000000'],nm:'pc',rib:1},
+{id:3601214,pl:'Świąteczne zawieszki do kluczy',o:'Christmas Keychain Charms',u:'https://makerworld.com/en/models/3601214-christmas-keychain-charms',d:'Pięć wzorów: choinka, prezent, bombka, śnieżynka i bałwanek. Jeden kolor, bez imion, więc najszybciej i najprościej.',one:'ok. 10 min',est:45,grp:'7 osób',pc:57,cols:['#118002','#E8AFCF','#FB0207','#C3EFEE','#FFFFFF'],nm:'none'},
+{id:812528,pl:'Spiralna choinka‑zawieszka',o:'Spiral Christmas Tree Ornament',u:'https://makerworld.com/en/models/812528-spiral-christmas-tree-ornament',d:'Drukowana w trybie wazy (jedna ścianka), więc jedwab Tri‑Color będzie się na niej ładnie mienił. Bardzo popularna, 3 g na sztukę.',one:'29 min',est:116,grp:'4 pary',pc:1857,cols:['#FFFFFF'],nm:'none'},
+{id:3508765,pl:'Śnieżynka 2026, brelok',o:'Snowflake 2026 Keychain Stocking or Ornament Charm',u:'https://makerworld.com/en/models/3508765-snowflake-2026-keychain-stocking-or-ornament-charm',d:'Okrągły brelok z napisem 2026, w którym zero zastępuje śnieżynka. Szybki i dwukolorowy. Model jest nowy, ma dopiero kilka wydruków.',one:'16 min',est:95,grp:'7 osób',pc:2,cols:['#FFFFFF','#C12E1F'],nm:'none'},
+{id:3689967,pl:'Okrągłe zawieszki na choinkę',o:'Christmas Tree Ornaments | Merry Christmas',u:'https://makerworld.com/en/models/3689967-christmas-tree-ornaments-merry-christmas',d:'Sześć wzorów: lampion, bałwanek, piernik, prezent, czapka Mikołaja i sanie. Jeden kolor, bez imion.',one:'25–30 min',est:160,grp:'7 osób',pc:14,cols:['#FFFFFF'],nm:'none'},
+{id:793153,pl:'Czapka Mikołaja z imieniem',o:'Custom Xmas Hat Ornament/Keychain',u:'https://makerworld.com/en/models/793153-custom-xmas-hat-ornament-keychain',d:'Brelok albo zawieszka w kształcie czapki z imieniem. Trzy kolory, profil dla A1.',one:'27 min',est:110,grp:'4 pary',pc:384,cols:['#FFFFFF','#FB0207','#000000'],nm:'pc'},
+{id:3558606,pl:'Skarpeta z imieniem',o:'Christmas Stocking Ornament with Custom Name',u:'https://makerworld.com/en/models/3558606-christmas-stocking-ornament-with-custom-name',d:'Klasyczna skarpeta na choinkę z imieniem na pasku, ok. 6 × 9 cm. Dwa kolory, bez podpór.',one:'36 min',est:145,grp:'4 pary',pc:210,cols:['#8E1B22','#F3EADB'],nm:'pc'},
+{id:1993695,pl:'Zawieszka z imieniem (Customize)',o:'Christmas Name Ornament - Customizable',u:'https://makerworld.com/en/models/1993695-christmas-name-ornament-customizable',d:'Imię wpisujesz przyciskiem Customize na stronie MakerWorld, bez komputera. Dwa kolory, profil dla A1.',one:'47 min',est:190,grp:'4 pary',pc:117,cols:['#FFFFFF','#FF6910'],nm:'web',slow:1},
+{id:3783620,pl:'Zawieszka i bilecik w stylu japandi',o:'Personalized Japandi Christmas Ornament & Gift Tag',u:'https://makerworld.com/en/models/3783620-personalized-japandi-christmas-ornament-gift-tag',d:'Kula, choinka, gwiazda i prezent z napisami. Autor zaleca pauzę na wysokości 2,6 mm. Pętelka na wstążkę albo do przyczepienia do prezentu. Nowy model, mało wydruków.',one:'25–34 min',est:125,grp:'4 pary',pc:2,cols:['#3F5641','#E6D3B3','#8E1B26'],nm:'pc'},
+{id:1961712,pl:'Choinka z imieniem, jako winietka',o:'Customizable Christmas Tree with Name',u:'https://makerworld.com/en/models/1961712-customizable-christmas-tree-with-name',d:'Zielona choinka, czerwona kokarda i białe wypukłe imię. Nadaje się jako winietka przy talerzu, zawieszka albo upominek.',one:'51 min',est:205,grp:'4 pary',pc:249,cols:['#FFFFFF','#00AE42','#FF0013'],nm:'pc',slow:1},
+{id:3581881,pl:'Wyskakująca choinka',o:'Pop-Up Tree by Pork3D.com',u:'https://makerworld.com/en/models/3581881-pop-up-tree-by-pork3d-com',d:'Drukuje się jako płaska moneta, a po wyciągnięciu rozkłada się w choinkę. Efekt „wow” przy stole, jeden kolor. Płyta drukuje się prawie 3 h.',one:'płyta 2 h 44 min',est:164,grp:'płyta',pc:55,cols:['#FFFFFF'],nm:'none',slow:1},
+{id:815420,pl:'Kartka z choinką i prezentami',o:'Christmas Tree Gift Card Kit | Multiple Languages',u:'https://makerworld.com/en/models/815420-christmas-tree-gift-card-kit-multiple-languages',d:'Najpopularniejszy model na tej liście (3825 wydruków): kartka z elementami do wyłamania i złożenia choinki. Na 7 sztuk nie zdążysz, ale jedna dla gospodarzy jest realna.',one:'1 h 27 min',est:350,grp:'4 pary',pc:3825,cols:['#F7D959','#DE4343','#00AE42'],nm:'none',slow:1}
 ];
-let picked=new Set(),filter='all';
-try{picked=new Set(JSON.parse(localStorage.getItem('wig-picked')||'[]'))}catch(e){}
+const LIM=240;
 const fmt=m=>{const h=Math.floor(m/60),r=m%60;return h?(r?`${h} h ${r} min`:`${h} h`):`${r} min`};
+const nmTag={pc:'<span class="tag pc">Imię w Bambu Studio</span>',web:'<span class="tag web">Imię w przeglądarce</span>',none:'<span class="tag free">Bez imion</span>'};
+let picked=new Set(),filter='all';
+try{picked=new Set(JSON.parse(localStorage.getItem('wig-mw')||'[]'))}catch(e){}
+const show=(m)=>filter==='all'||(filter==='fit'&&m.est<=LIM)||(filter==='rib'&&m.rib)||(filter==='none'&&m.nm==='none')||(filter==='picked'&&picked.has(m.id));
+const max=Math.max(...M.map(m=>m.est),LIM);
+document.getElementById('chart').innerHTML=[...M].sort((a,b)=>a.est-b.est).map(m=>{const w=m.est/max*100;return `<div class="row"><span title="${m.pl}">${m.pl}${m.grp==='4 pary'?' (4 pary)':''}</span><div class="track"><i class="${m.est>LIM?'slow':''}" style="width:${w}%"></i><div class="limit" style="left:${LIM/max*100}%"></div></div><em>${fmt(m.est)}</em></div>`}).join('');
 const grid=document.getElementById('grid');
-const show=(it,i)=>filter==='all'||(filter==='me'&&it.src==='me')||(filter==='fast'&&it.m<=60)||(filter==='pairs'&&it.who==='4 pary')||(filter==='picked'&&picked.has(i));
 const render=()=>{
- grid.innerHTML=ideas.map((it,i)=>show(it,i)?`<article class="card${picked.has(i)?' on':''}">
- <div class="pic"><svg viewBox="0 0 200 140" role="img" aria-label="${it.t}">${pics[it.p]()}</svg></div>
- <div class="body"><span class="num">Pomysł ${i+1}</span><h3>${it.t}</h3><p class="desc">${it.d}</p>
- <div class="tags"><span class="tag time${it.slow?' slow':''}">ok. ${fmt(it.m)}</span><span class="tag">${it.who}</span><span class="tag">${it.mat}</span><span class="tag ${it.src}">${it.src==='me'?'Przygotuję plik':'Gotowiec z MakerWorld'}</span></div>
- <button class="pick" id="pick-${i}" data-i="${i}" aria-pressed="${picked.has(i)}">${picked.has(i)?'Wybrane ✓':'Wybieram'}</button></div></article>`:'').join('')||'<p class="desc">Nic tu jeszcze nie ma. Zaznacz pomysły przyciskiem „Wybieram”.</p>';
- const tot=[...picked].reduce((a,i)=>a+(ideas[i]?.m||0),0),n=picked.size;
+ grid.innerHTML=M.filter(show).map(m=>`<article class="card${picked.has(m.id)?' on':''}">
+ <div class="top"><div><h3>${m.pl}</h3><p class="orig">${m.o}</p></div><div class="dots">${m.cols.map(c=>`<i style="background:${c}"></i>`).join('')}</div></div>
+ <p class="desc">${m.d}</p>
+ <div class="stats"><div class="stat"><b>${m.one}</b><span>1 szt. (profil)</span></div><div class="stat"><b>ok. ${fmt(m.est)}</b><span>${m.grp==='płyta'?'jedna płyta':'dla '+m.grp}</span></div></div>
+ <div class="tags">${nmTag[m.nm]}${m.rib?'<span class="tag rib">Wstążka w środku</span>':''}<span class="tag">${m.pc.toLocaleString('pl-PL')} wydruków</span>${m.est>LIM?'<span class="tag">nie zmieści się w 4 h</span>':''}</div>
+ <div class="acts"><a href="${m.u}" target="_blank" rel="noopener">Zdjęcia i model</a><button id="pick-${m.id}" data-id="${m.id}" aria-pressed="${picked.has(m.id)}">${picked.has(m.id)?'Wybrane ✓':'Wybieram'}</button></div></article>`).join('')||'<p class="desc">Nic tu jeszcze nie ma. Zaznacz modele przyciskiem „Wybieram”.</p>';
+ const tot=M.filter(m=>picked.has(m.id)).reduce((a,m)=>a+m.est,0),n=picked.size;
  const fill=document.getElementById('fill');
- fill.style.width=Math.min(100,tot/240*100)+'%';fill.classList.toggle('over',tot>240);
- document.getElementById('sum').textContent=n?`Wybrane: ${n} · łącznie ok. ${fmt(tot)} druku · ${tot<=240?'zostaje '+fmt(240-tot)+' zapasu z 4 h':'za dużo o '+fmt(tot-240)+', wybierz mniej'}`:'Nic nie wybrano. Zaznacz pomysły przyciskiem „Wybieram”.';
+ fill.style.width=Math.min(100,tot/LIM*100)+'%';fill.classList.toggle('over',tot>LIM);
+ document.getElementById('sum').textContent=n?`Wybrane: ${n} · łącznie ok. ${fmt(tot)} druku · ${tot<=LIM?'zostaje '+fmt(LIM-tot)+' z 4 h':'za dużo o '+fmt(tot-LIM)+', wybierz mniej'}`:'Nic nie wybrano. Zaznacz modele przyciskiem „Wybieram”.';
 };
-grid.addEventListener('click',e=>{const b=e.target.closest('.pick');if(!b)return;const i=+b.dataset.i;picked.has(i)?picked.delete(i):picked.add(i);try{localStorage.setItem('wig-picked',JSON.stringify([...picked]))}catch(e){}render();document.getElementById('pick-'+i)?.focus()});
+grid.addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;const id=+b.dataset.id;picked.has(id)?picked.delete(id):picked.add(id);try{localStorage.setItem('wig-mw',JSON.stringify([...picked]))}catch(e){}render();document.getElementById('pick-'+id)?.focus()});
 document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;for(const x of document.querySelectorAll('#filters button'))x.setAttribute('aria-pressed',x===b);render()});
-const names=['Ania','Tomek','Kasia','Marek','Ola','Piotr','Zosia'];
-let pl=`<rect x="10" y="10" width="380" height="280" rx="14" fill="url(#pei)"/><rect x="10" y="10" width="380" height="280" rx="14" fill="none" stroke="#4a4234" stroke-width="3"/>`;
-names.forEach((n,k)=>{const c=k%2,r=Math.floor(k/2),x=c?212:40,y=28+r*66;pl+=`<ellipse cx="${x+76}" cy="${y+54}" rx="70" ry="5" fill="rgba(0,0,0,.35)"/><rect x="${x}" y="${y}" width="150" height="50" rx="16" fill="${S}"/><circle cx="${x+20}" cy="${y+25}" r="6" fill="#2c2820"/>${tx(x+86,y+34,24,n)}`});
-document.getElementById('plate').innerHTML=pl;
 render();
 }
 </script>
