@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wigilijne wydruki dla gości</title>
-<meta name="claude:search" content="Szybkie świąteczne spinnery, fidgety i zawieszki bez imion z MakerWorld do wydrukowania na Bambu Lab A1 dla 7 osób przed 15:00: kręcąca się choinka, 7 różnych spinnerów, gwiazdka-fidget, zawieszki z obracanymi warstwami, składana czapka Mikołaja. Przy każdym link, czas z profilu autora, szacunek dla 7 osób i dobór filamentu. Można zaznaczać modele, a strona sumuje czas względem 4 godzin. Świąteczna, ciemnozielona strona z wykresem czasu i kartami.">
+<meta name="claude:search" content="Szybkie świąteczne spinnery, fidgety, zawieszki i ramki-bombki na wspólne zdjęcie bez imion z MakerWorld do wydrukowania na Bambu Lab A1 dla 7 osób przed 15:00: kręcąca się choinka, 7 różnych spinnerów, gwiazdka-fidget, zawieszki z obracanymi warstwami, składana czapka Mikołaja. Przy każdym link, czas z profilu autora, szacunek dla 7 osób i dobór filamentu. Można zaznaczać modele, a strona sumuje czas względem 4 godzin. Świąteczna, ciemnozielona strona z wykresem czasu i kartami.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;600&display=swap">
 <style>
@@ -88,14 +88,14 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 <header class="band">
  <div class="wrap hero">
   <div>
-   <h1>Szybkie kręciołki i zawieszki dla wszystkich gości</h1>
-   <p class="lead">8 gotowych modeli z MakerWorld bez imion: kręcące się choinki, spinnery, gwiazdki‑fidgety i zawieszki. Każdy drukuje się w kilkanaście do kilkudziesięciu minut, więc 7 sztuk zdążysz przed 15:00. Zdjęcia pochodzą od autorów modeli z MakerWorld; dotknij miniatury, żeby zobaczyć kolejne.</p>
+   <h1>Szybkie kręciołki, zawieszki i ramki na wspólne zdjęcie</h1>
+   <p class="lead">17 gotowych modeli z MakerWorld bez imion: kręcące się choinki, spinnery, zawieszki oraz bombki, gwiazdy i prezenty z miejscem na Wasze wspólne zdjęcie. Każdy drukuje się w kilkanaście do kilkudziesięciu minut, więc 7 sztuk zdążysz przed 15:00. Zdjęcia pochodzą od autorów modeli z MakerWorld; dotknij miniatury, żeby zobaczyć kolejne.</p>
    <div class="pick">
     <h3>Mój wybór na dziś</h3>
     <ol>
      <li><b>Choinka‑spinner</b> dla każdego z 7 gości: ok. 2 h 50 z telefonu, sztuka po sztuce.</li>
      <li>Jeśli wolisz, żeby każdy dostał inny kształt: <b>7 różnych spinnerów</b> (bałwan, Mikołaj, piernik, renifer, rękawiczka, skarpeta, Grinch), ok. 2 h 55.</li>
-     <li>Gdy zostanie czas: <b>zawieszki z obracanymi warstwami</b>, jedna na parę (4 szt. w ok. 1 h).</li>
+     <li>Ze wspólnym zdjęciem: <b>bombka z kokardą</b> albo <b>gwiazda</b> z zatrzaskiwaną klapką, ok. 3 h dla 7 osób albo ok. 2 h dla 4 par.</li>
     </ol>
    </div>
    <p class="note">Czas „1 szt.” pochodzi z profilu autora na MakerWorld. Czas „dla 7 osób” to mój szacunek przy druku po jednej sztuce z Handy, z doliczonymi ok. 5 min na nagrzanie i start każdego wydruku. Kropki to filament, który polecam z Twoich: Tri‑Color silk, białe PLA albo zielony PETG.</p>
@@ -115,11 +115,12 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
    <button id="f-all" data-f="all" aria-pressed="true">Wszystkie</button>
    <button id="f-spin" data-f="spin" aria-pressed="false">Kręcą się</button>
    <button id="f-orn" data-f="orn" aria-pressed="false">Zawieszki</button>
+   <button id="f-photo" data-f="photo" aria-pressed="false">Ze zdjęciem</button>
    <button id="f-fit" data-f="fit" aria-pressed="false">7 szt. w 4 h</button>
    <button id="f-picked" data-f="picked" aria-pressed="false">Zaznaczone</button>
   </div>
   <div class="grid" id="grid"></div>
-  <p class="skip">Odrzuciłem, bo jedna sztuka trwa za długo: spiralną choinkę Twist Tree (2,5 h), SpinFlake (1 h 25), choinkę‑klikacz (1,5 h), „The Real Christmas Tree Fidget” (1,5 h), kręcącą się choinkę w ramce (1 h za sztukę), składaną choinkę na podstawce (ponad 4 h) i żyroskopowe breloki (ok. 3 h).</p>
+  <p class="skip">Bombki z litofanem (zdjęcie widać dopiero pod światło, potrzebna dioda) pominąłem, bo wymagają przygotowania osobnego pliku ze zdjęciem. Odrzuciłem też, bo jedna sztuka trwa za długo: spiralną choinkę Twist Tree (2,5 h), SpinFlake (1 h 25), choinkę‑klikacz (1,5 h), „The Real Christmas Tree Fidget” (1,5 h), kręcącą się choinkę w ramce (1 h za sztukę), składaną choinkę na podstawce (ponad 4 h) i żyroskopowe breloki (ok. 3 h).</p>
  </div>
 </main>
 
@@ -130,6 +131,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
    <div><h3>Z Bambu Handy</h3><p>W zakładce z modelami MakerWorld wyszukaj angielski tytuł z karty, wybierz profil i „Print”. Większość tych modeli ma profil autora na inną drukarkę (P1S, X1C, A1 mini). Handy zwykle proponuje wtedy przeliczenie na A1. Jeśli tego nie zrobi, pobierz plik i otwórz go w Pandy.</p></div>
    <div><h3>Szybciej: kilka sztuk naraz</h3><p>Jeden wydruk z 7 sztukami na płycie trwa krócej niż 7 osobnych, bo drukarka nagrzewa się i kalibruje tylko raz. W Pandy możesz ułożyć kopie na płycie przed cięciem. Z samego Handy drukujesz po jednej sztuce.</p></div>
    <div><h3>Tri‑Color silk</h3><p>W modelach jednokolorowych ten filament sam robi efekt: każda sztuka mieni się niebieskim, zielonym i fioletowym. Ustaw go jak wcześniej: Generic PLA Silk, 220°C, stół 55°C.</p></div>
+   <div><h3>Zdjęcie do ramek</h3><p>Ramki trzymają zwykłe zdjęcie wydrukowane na papierze, zwykle o średnicy 6–7,5 cm. Wydrukuj je na papierze fotograficznym albo grubszym papierze, odrysuj klapkę z tyłu ramki i wytnij. Wydrukuj jedną ramkę na próbę, zanim wytniesz 7 zdjęć.</p></div>
    <div><h3>Spinnery: po wydruku</h3><p>Ruchome części drukują się od razu złożone. Gdy coś się nie kręci, przekręć je mocno kilka razy, żeby oderwać cienkie mostki. Nie skracaj chłodzenia i nie zmieniaj wysokości warstwy, bo luzy między częściami się zatrą.</p></div>
   </div>
  </div>
@@ -145,6 +147,15 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 <script>
 {
 const M=[
+{id:2116884,t:'photo',pl:'Bombka z kokardą na zdjęcie',o:'Christmas Bauble Photo Frame with Bow – Snap-Fit',u:'https://makerworld.com/en/models/2116884-christmas-bauble-photo-frame-with-bow-snap-fit',d:'Okrągła bombka z kokardą. Zdjęcie wkładasz od tyłu i zamykasz zatrzaskiwaną klapką, bez kleju. Autor poleca jedwabny filament, więc Tri‑Color będzie pasował. Jeden kolor, 9 g.',one:'25 min',est:210,grp:'7 osób',pc:3993,n:2,c:1,prof:'A1 mini',fil:['tri','wh']},
+{id:2128543,t:'photo',pl:'Gwiazda na zdjęcie',o:'Star-Shaped Photo Frame Ornament Snap-Fit',u:'https://makerworld.com/en/models/2128543-star-shaped-photo-frame-ornament-snap-fit',d:'Ta sama seria i ten sam zatrzask co bombka, ale w kształcie gwiazdy. Najszybsza z ramek: 19 min i 7 g.',one:'19 min',est:168,grp:'7 osób',pc:2625,c:1,prof:'A1 mini',fil:['tri','wh']},
+{id:2116843,t:'photo',pl:'Prosta bombka na zdjęcie',o:'Christmas Bauble Photo Frame Ornament – Snap-Fit',u:'https://makerworld.com/en/models/2116843-christmas-bauble-photo-frame-ornament-snap-fit',d:'Klasyczna bombka bez kokardy, z zatrzaskiwaną klapką z tyłu. Jeden kolor, 7 g.',one:'20 min',est:175,grp:'7 osób',pc:2076,n:2,c:1,prof:'A1 mini',fil:['tri','wh']},
+{id:2031495,t:'photo',pl:'Okrągła ramka z szablonem do wycięcia',o:'Reusable Photo Frame Christmas Tree Ornament',u:'https://makerworld.com/en/models/2031495-reusable-photo-frame-christmas-tree-ornament',d:'Dwie zatrzaskiwane części. W plikach jest szablon, po którym odrysowujesz i wycinasz zdjęcie. Są trzy rozmiary: 60, 80 i 100 mm, każdy z profilem dla A1. Zdjęcie można co roku wymienić.',one:'29 min (60 mm)',est:238,grp:'7 osób',pc:854,c:1,prof:'A1',fil:['wh','tri']},
+{id:2132343,t:'photo',pl:'Prezent z kokardą na zdjęcie',o:'Christmas Gift/Present Photo Frame Snap-Fit',u:'https://makerworld.com/en/models/2132343-christmas-gift-present-photo-frame-snap-fit',d:'Kwadratowa ramka‑prezent z kokardą, z tej samej serii co bombka i gwiazda. Kwadrat najlepiej mieści zdjęcie grupowe. Jeden kolor, 12 g.',one:'30 min',est:140,grp:'4 pary',pc:3182,c:1,prof:'A1 mini',fil:['tri','wh']},
+{id:2109083,t:'photo',pl:'Dzwonek na zdjęcie',o:'Christmas Tree Photo Frame Ornament Snap-Fit (Bell)',u:'https://makerworld.com/en/models/2109083-christmas-tree-photo-frame-ornament-snap-fit',d:'Ramka w kształcie dzwonka z kokardą, też z zatrzaskiwaną klapką. Jeden kolor, 12 g.',one:'33 min',est:152,grp:'4 pary',pc:1585,c:1,prof:'A1 mini',fil:['tri','wh']},
+{id:3421859,t:'photo',pl:'Okrągła zawieszka z kokardą, 85 mm',o:'Christmas Photo Ornament with Bow | No Glue',u:'https://makerworld.com/en/models/3421859-christmas-photo-ornament-with-bow-no-glue',d:'Większa: zawieszka ma 85 mm, a zdjęcie 75 mm średnicy, więc twarze na zdjęciu grupowym będą lepiej widoczne. Tył zamykają cztery zatrzaski. Ma gotowy profil dla A1.',one:'46 min',est:204,grp:'4 pary',pc:1210,c:1,prof:'A1',fil:['tri','wh']},
+{id:3542565,t:'photo',pl:'Ramka‑prezent, większa',o:'Christmas Gift Photo Frame Ornament',u:'https://makerworld.com/en/models/3542565-christmas-gift-photo-frame-ornament',d:'Prezent z kokardą i osobnym tyłem. Bardzo popularny (prawie 4,9 tys. wydruków), jest też profil dla A1 i szybki profil dla PETG.',one:'41 min',est:184,grp:'4 pary',pc:4849,c:1,prof:'P1S / A1',fil:['tri','gr']},
+{id:3421170,t:'photo',pl:'Stojąca choinka ze zdjęciem',o:'Christmas Tree Photo Frame',u:'https://makerworld.com/en/models/3421170-christmas-tree-photo-frame',d:'Nie zawieszka, tylko stojąca choinka z okrągłą ramką. Wersja 15 cm to ładny prezent dla gospodarzy albo na stół. Jest też mała wersja 9 cm (34 min).',one:'1 h 28 min (15 cm)',est:93,grp:'1 szt. na stół',pc:9360,c:1,prof:'P2S',fil:['gr','wh']},
 {id:3468363,t:'spin',pl:'Choinka‑spinner',o:'Christmas Tree Fidget Spinner | Quick Print Toy',u:'https://makerworld.com/en/models/3468363-christmas-tree-fidget-spinner-quick-print-toy',d:'Choinka z gwiazdką, której środek kręci się jak spinner. Jeden kolor, bez AMS, 8 g. Najczęściej drukowany spinner z tych, które znalazłem.',one:'19 min',est:168,grp:'7 osób',pc:8846,c:1,prof:'P1S',fil:['tri','gr']},
 {id:3659568,t:'spin',pl:'7 różnych świątecznych spinnerów',o:'Christmas Fidget Spinners (Grinch, Snowman, Santa…)',u:'https://makerworld.com/en/models/3659568-christmas-fidget-spinners',d:'Osobne profile: bałwan, Mikołaj, piernik, renifer, rękawiczka, skarpeta i Grinch. To dokładnie 7 kształtów, więc każdy gość dostanie inny. Każdy jednokolorowy, 6–8 g.',one:'18–22 min',est:175,grp:'7 osób',pc:805,c:1,prof:'A1 mini',fil:['tri','wh']},
 {id:1990985,t:'spin',pl:'Płyta świątecznych spinnerów',o:'Christmas Fidget Spinners',u:'https://makerworld.com/en/models/1990985-christmas-fidget-spinners',d:'Autor przygotował płyty z wieloma spinnerami naraz. Według opisu 10 sztuk drukuje się w nieco ponad godzinę. To najszybsza droga do 7 prezentów, ale profil jest na X1C, więc na A1 policz trochę dłużej.',one:'płyta 1 h 10–1 h 25',est:100,grp:'płyta, ok. 10 szt.',pc:1106,n:2,c:1,prof:'X1C',fil:['tri','wh']},
@@ -169,8 +180,8 @@ const render=()=>{
  <div class="thumbs">${[...Array(m.n||3).keys()].map(i=>`<button data-ph="${m.id}" data-i="${i}" aria-pressed="${i===0}" aria-label="Zdjęcie ${i+1}"><img src="img/${m.id}-${i}.jpg" alt="" loading="lazy"></button>`).join('')}</div>
  <div class="top"><div><h3>${m.pl}</h3><p class="orig">${m.o}</p></div><div class="dots" title="Polecany filament: ${m.fil.map(f=>filName[f]).join(' albo ')}">${m.fil.map(f=>`<i class="${f}"></i>`).join('')}</div></div>
  <p class="desc">${m.d}</p>
- <div class="stats"><div class="stat"><b>${m.one}</b><span>1 szt. (profil autora)</span></div><div class="stat"><b>ok. ${fmt(m.est)}</b><span>${m.grp.startsWith('płyta')?m.grp:'dla '+m.grp}</span></div></div>
- <div class="tags"><span class="tag ${m.t==='spin'?'pc':'free'}">${m.t==='spin'?'Kręci się':'Zawieszka'}</span><span class="tag">${m.c===1?'1 kolor':'2 kolory'}</span>${m.prof?`<span class="tag">profil: ${m.prof}</span>`:''}<span class="tag">${m.pc.toLocaleString('pl-PL')} wydruków</span></div>
+ <div class="stats"><div class="stat"><b>${m.one}</b><span>1 szt. (profil autora)</span></div><div class="stat"><b>ok. ${fmt(m.est)}</b><span>${/^(płyta|1 szt)/.test(m.grp)?m.grp:'dla '+m.grp}</span></div></div>
+ <div class="tags"><span class="tag ${{spin:'pc',orn:'free',photo:'web'}[m.t]}">${{spin:'Kręci się',orn:'Zawieszka',photo:'Na zdjęcie'}[m.t]}</span><span class="tag">${m.c===1?'1 kolor':'2 kolory'}</span>${m.prof?`<span class="tag">profil: ${m.prof}</span>`:''}<span class="tag">${m.pc.toLocaleString('pl-PL')} wydruków</span></div>
  <p class="orig">Polecam: ${m.fil.map(f=>filName[f]).join(' albo ')}</p>
  <div class="acts"><a href="${m.u}" target="_blank" rel="noopener">Zdjęcia i model</a><button id="pick-${m.id}" data-id="${m.id}" aria-pressed="${picked.has(m.id)}">${picked.has(m.id)?'Wybrane ✓':'Wybieram'}</button></div></article>`).join('')||'<p class="desc">Nic tu jeszcze nie ma. Zaznacz modele przyciskiem „Wybieram”.</p>';
  const tot=M.filter(m=>picked.has(m.id)).reduce((a,m)=>a+m.est,0),n=picked.size;
