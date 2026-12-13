@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wigilijne wydruki dla gości</title>
-<meta name="claude:search" content="Wybór 14 gotowych świątecznych modeli z MakerWorld do wydrukowania na Bambu Lab A1 przed wigilią ze znajomymi: breloki z imionami, zawieszki na choinkę, ozdoby ze wstążką wkładaną podczas pauzy. Przy każdym linki, czas z profilu druku, szacunek dla 7 osób lub 4 par, liczba wydruków i sposób wpisania imienia. Można zaznaczać modele, a strona sumuje czas względem 4 godzin. Świąteczna, ciemnozielona strona z wykresem czasu i kartami.">
+<meta name="claude:search" content="Szybkie świąteczne spinnery, fidgety i zawieszki bez imion z MakerWorld do wydrukowania na Bambu Lab A1 dla 7 osób przed 15:00: kręcąca się choinka, 7 różnych spinnerów, gwiazdka-fidget, zawieszki z obracanymi warstwami, składana czapka Mikołaja. Przy każdym link, czas z profilu autora, szacunek dla 7 osób i dobór filamentu. Można zaznaczać modele, a strona sumuje czas względem 4 godzin. Świąteczna, ciemnozielona strona z wykresem czasu i kartami.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;600&display=swap">
 <style>
@@ -53,6 +53,13 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .tag.web{background:var(--blue);color:#fff}
 .tag.pc{background:#5b4a1a;color:#fff}
 .tag.free{background:#2f7a4f;color:#fff}
+.dots i.tri{background:conic-gradient(#2f6fd6 0 33%,#2fae6a 0 66%,#8a4fd0 0)}
+.dots i.wh{background:#f4f4f0}
+.dots i.gr{background:#1f8a4c}
+.pick{background:var(--gold);color:#10271e;border-radius:18px;padding:18px;margin-top:20px}
+.pick h3{margin-bottom:6px}
+.pick p{font-size:15px}
+.pick ol{margin:8px 0 0;padding-left:20px;font-size:15px}
 .acts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:auto}
 .acts a{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--gold);color:#10271e;font-weight:600;text-decoration:none;text-align:center;padding:6px 10px}
 .acts button{border-radius:12px}
@@ -75,13 +82,21 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 <header class="band">
  <div class="wrap hero">
   <div>
-   <h1>Gotowe modele z MakerWorld na dzisiejszą wigilię</h1>
-   <p class="lead">14 istniejących projektów, które da się wydrukować na A1 przed przyjściem gości: breloki z imionami, zawieszki na choinkę i ozdoby ze wstążką wkładaną podczas pauzy. Każdy otworzysz na MakerWorld i wydrukujesz prosto z Bambu Handy.</p>
-   <p class="note">Czas „1 szt.” pochodzi z profilu druku na MakerWorld. Czas dla 7 osób albo 4 par to mój szacunek przy druku wszystkich sztuk naraz. Kolorowe kropki to kolory z profilu autora, a w Handy przypiszesz do nich swoje filamenty.</p>
+   <h1>Szybkie kręciołki i zawieszki dla wszystkich gości</h1>
+   <p class="lead">8 gotowych modeli z MakerWorld bez imion: kręcące się choinki, spinnery, gwiazdki‑fidgety i zawieszki. Każdy drukuje się w kilkanaście do kilkudziesięciu minut, więc 7 sztuk zdążysz przed 15:00.</p>
+   <div class="pick">
+    <h3>Mój wybór na dziś</h3>
+    <ol>
+     <li><b>Choinka‑spinner</b> dla każdego z 7 gości: ok. 2 h 50 z telefonu, sztuka po sztuce.</li>
+     <li>Jeśli wolisz, żeby każdy dostał inny kształt: <b>7 różnych spinnerów</b> (bałwan, Mikołaj, piernik, renifer, rękawiczka, skarpeta, Grinch), ok. 2 h 55.</li>
+     <li>Gdy zostanie czas: <b>zawieszki z obracanymi warstwami</b>, jedna na parę (4 szt. w ok. 1 h).</li>
+    </ol>
+   </div>
+   <p class="note">Czas „1 szt.” pochodzi z profilu autora na MakerWorld. Czas „dla 7 osób” to mój szacunek przy druku po jednej sztuce z Handy, z doliczonymi ok. 5 min na nagrzanie i start każdego wydruku. Kropki to filament, który polecam z Twoich: Tri‑Color silk, białe PLA albo zielony PETG.</p>
   </div>
   <div class="chart">
    <h3>Ile potrwa druk dla wszystkich</h3>
-   <p class="note" style="margin-top:0">Czerwona linia to 4 godziny, czyli Twój czas z zapasem.</p>
+   <p class="note" style="margin-top:0">Czerwona linia to 4 godziny, czyli czas do 15:00 z małym zapasem.</p>
    <div id="chart"></div>
   </div>
  </div>
@@ -92,13 +107,13 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
   <h2>Modele</h2>
   <div class="filters" id="filters">
    <button id="f-all" data-f="all" aria-pressed="true">Wszystkie</button>
-   <button id="f-fit" data-f="fit" aria-pressed="false">Mieszczą się w 4 h</button>
-   <button id="f-rib" data-f="rib" aria-pressed="false">Ze wstążką</button>
-   <button id="f-none" data-f="none" aria-pressed="false">Bez wpisywania imion</button>
+   <button id="f-spin" data-f="spin" aria-pressed="false">Kręcą się</button>
+   <button id="f-orn" data-f="orn" aria-pressed="false">Zawieszki</button>
+   <button id="f-fit" data-f="fit" aria-pressed="false">7 szt. w 4 h</button>
    <button id="f-picked" data-f="picked" aria-pressed="false">Zaznaczone</button>
   </div>
   <div class="grid" id="grid"></div>
-  <p class="skip">Odrzuciłem, bo nie zdążysz: bombkę z imieniem (2,5 h za sztukę), choinkę‑klikacz (4,5 h), renifera z kokardą (7 h), pudełko na kartę podarunkową (2 h za sztukę) i zawieszki‑pierniczki (ponad 3 h).</p>
+  <p class="skip">Odrzuciłem, bo jedna sztuka trwa za długo: spiralną choinkę Twist Tree (2,5 h), SpinFlake (1 h 25), choinkę‑klikacz (1,5 h), „The Real Christmas Tree Fidget” (1,5 h), kręcącą się choinkę w ramce (1 h za sztukę), składaną choinkę na podstawce (ponad 4 h) i żyroskopowe breloki (ok. 3 h).</p>
  </div>
 </main>
 
@@ -106,10 +121,10 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
  <div class="wrap">
   <h2>Jak to wydrukować z telefonu</h2>
   <div class="how">
-   <div><h3>Bez imion: od razu z Handy</h3><p>W Bambu Handy otwórz zakładkę z modelami MakerWorld, wyszukaj tytuł (oryginalny, po angielsku), wybierz profil dla A1 i „Print”. Przypisz kolory modelu do slotów AMS lite: białe PLA i Tri‑Color.</p></div>
-   <div><h3>Z imionami: przycisk „Customize”</h3><p>Modele oznaczone „Imię w przeglądarce” mają na MakerWorld przycisk Customize. Wpisujesz imię na stronie, a gotowy model drukujesz. Działa w przeglądarce w telefonie.</p></div>
-   <div><h3>Z imionami: Bambu Studio</h3><p>Przy modelach oznaczonych „Imię w Bambu Studio” zmieniasz tekst narzędziem Text na komputerze. Jeśli nie masz komputera pod ręką, wybierz model bez imion albo z Customize.</p></div>
-   <div><h3>Wstążka i pauza</h3><p>Drukarka zatrzyma się na ustawionej warstwie. Kładziesz wstążkę (w opisie autora: ok. 12 mm szerokości) w rowek, czasem z kropką kleju, i wznawiasz druk w Handy. Kolejne warstwy zamykają wstążkę w środku.</p></div>
+   <div><h3>Z Bambu Handy</h3><p>W zakładce z modelami MakerWorld wyszukaj angielski tytuł z karty, wybierz profil i „Print”. Większość tych modeli ma profil autora na inną drukarkę (P1S, X1C, A1 mini). Handy zwykle proponuje wtedy przeliczenie na A1. Jeśli tego nie zrobi, pobierz plik i otwórz go w Pandy.</p></div>
+   <div><h3>Szybciej: kilka sztuk naraz</h3><p>Jeden wydruk z 7 sztukami na płycie trwa krócej niż 7 osobnych, bo drukarka nagrzewa się i kalibruje tylko raz. W Pandy możesz ułożyć kopie na płycie przed cięciem. Z samego Handy drukujesz po jednej sztuce.</p></div>
+   <div><h3>Tri‑Color silk</h3><p>W modelach jednokolorowych ten filament sam robi efekt: każda sztuka mieni się niebieskim, zielonym i fioletowym. Ustaw go jak wcześniej: Generic PLA Silk, 220°C, stół 55°C.</p></div>
+   <div><h3>Spinnery: po wydruku</h3><p>Ruchome części drukują się od razu złożone. Gdy coś się nie kręci, przekręć je mocno kilka razy, żeby oderwać cienkie mostki. Nie skracaj chłodzenia i nie zmieniaj wysokości warstwy, bo luzy między częściami się zatrą.</p></div>
   </div>
  </div>
 </section>
@@ -124,43 +139,38 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 <script>
 {
 const M=[
-{id:3582210,pl:'Zawieszki z imionami: wersja na 7 imion',o:'Customizable Christmas Ornament AMS & NO AMS',u:'https://makerworld.com/en/models/3582210-customizable-christmas-ornament-ams-no-ams',d:'Autor przygotował gotowy profil dla A1 na dokładnie 7 imion na jednej płycie. Jest też wersja bez AMS ze zmianą koloru podczas pauzy.',one:'cała płyta 1 h 24 min',est:84,grp:'7 osób',pc:341,cols:['#343D3A','#1C774B','#CFA34B','#FFF4E2'],nm:'pc'},
-{id:3454333,pl:'Brelok z imieniem, świąteczny',o:'Personalized Christmas Name Keychain',u:'https://makerworld.com/en/models/3454333-personalized-christmas-name-keychain',d:'Najczęściej drukowany brelok z imieniem z tej listy. Dwa kolory, profil od razu dla A1, 5 g na sztukę.',one:'18 min',est:105,grp:'7 osób',pc:1273,cols:['#ED1836','#FFFDF8'],nm:'pc'},
-{id:2023066,pl:'Ozdoba ze wstążką i literami',o:'Ribbon Ornament',u:'https://makerworld.com/en/models/2023066-ribbon-ornament',d:'Literki‑koraliki z imieniem lub życzeniami na wstążce. Wstążkę wkłada się w trakcie pauzy (ok. 10–15 warstwy) z kropką kleju. Dokładnie ten patent, o który pytałeś.',one:'płyta 28–53 min',est:110,grp:'7 osób',pc:318,cols:['#FFFFFF','#000000'],nm:'pc',rib:1},
-{id:3601214,pl:'Świąteczne zawieszki do kluczy',o:'Christmas Keychain Charms',u:'https://makerworld.com/en/models/3601214-christmas-keychain-charms',d:'Pięć wzorów: choinka, prezent, bombka, śnieżynka i bałwanek. Jeden kolor, bez imion, więc najszybciej i najprościej.',one:'ok. 10 min',est:45,grp:'7 osób',pc:57,cols:['#118002','#E8AFCF','#FB0207','#C3EFEE','#FFFFFF'],nm:'none'},
-{id:812528,pl:'Spiralna choinka‑zawieszka',o:'Spiral Christmas Tree Ornament',u:'https://makerworld.com/en/models/812528-spiral-christmas-tree-ornament',d:'Drukowana w trybie wazy (jedna ścianka), więc jedwab Tri‑Color będzie się na niej ładnie mienił. Bardzo popularna, 3 g na sztukę.',one:'29 min',est:116,grp:'4 pary',pc:1857,cols:['#FFFFFF'],nm:'none'},
-{id:3508765,pl:'Śnieżynka 2026, brelok',o:'Snowflake 2026 Keychain Stocking or Ornament Charm',u:'https://makerworld.com/en/models/3508765-snowflake-2026-keychain-stocking-or-ornament-charm',d:'Okrągły brelok z napisem 2026, w którym zero zastępuje śnieżynka. Szybki i dwukolorowy. Model jest nowy, ma dopiero kilka wydruków.',one:'16 min',est:95,grp:'7 osób',pc:2,cols:['#FFFFFF','#C12E1F'],nm:'none'},
-{id:3689967,pl:'Okrągłe zawieszki na choinkę',o:'Christmas Tree Ornaments | Merry Christmas',u:'https://makerworld.com/en/models/3689967-christmas-tree-ornaments-merry-christmas',d:'Sześć wzorów: lampion, bałwanek, piernik, prezent, czapka Mikołaja i sanie. Jeden kolor, bez imion.',one:'25–30 min',est:160,grp:'7 osób',pc:14,cols:['#FFFFFF'],nm:'none'},
-{id:793153,pl:'Czapka Mikołaja z imieniem',o:'Custom Xmas Hat Ornament/Keychain',u:'https://makerworld.com/en/models/793153-custom-xmas-hat-ornament-keychain',d:'Brelok albo zawieszka w kształcie czapki z imieniem. Trzy kolory, profil dla A1.',one:'27 min',est:110,grp:'4 pary',pc:384,cols:['#FFFFFF','#FB0207','#000000'],nm:'pc'},
-{id:3558606,pl:'Skarpeta z imieniem',o:'Christmas Stocking Ornament with Custom Name',u:'https://makerworld.com/en/models/3558606-christmas-stocking-ornament-with-custom-name',d:'Klasyczna skarpeta na choinkę z imieniem na pasku, ok. 6 × 9 cm. Dwa kolory, bez podpór.',one:'36 min',est:145,grp:'4 pary',pc:210,cols:['#8E1B22','#F3EADB'],nm:'pc'},
-{id:1993695,pl:'Zawieszka z imieniem (Customize)',o:'Christmas Name Ornament - Customizable',u:'https://makerworld.com/en/models/1993695-christmas-name-ornament-customizable',d:'Imię wpisujesz przyciskiem Customize na stronie MakerWorld, bez komputera. Dwa kolory, profil dla A1.',one:'47 min',est:190,grp:'4 pary',pc:117,cols:['#FFFFFF','#FF6910'],nm:'web',slow:1},
-{id:3783620,pl:'Zawieszka i bilecik w stylu japandi',o:'Personalized Japandi Christmas Ornament & Gift Tag',u:'https://makerworld.com/en/models/3783620-personalized-japandi-christmas-ornament-gift-tag',d:'Kula, choinka, gwiazda i prezent z napisami. Autor zaleca pauzę na wysokości 2,6 mm. Pętelka na wstążkę albo do przyczepienia do prezentu. Nowy model, mało wydruków.',one:'25–34 min',est:125,grp:'4 pary',pc:2,cols:['#3F5641','#E6D3B3','#8E1B26'],nm:'pc'},
-{id:1961712,pl:'Choinka z imieniem, jako winietka',o:'Customizable Christmas Tree with Name',u:'https://makerworld.com/en/models/1961712-customizable-christmas-tree-with-name',d:'Zielona choinka, czerwona kokarda i białe wypukłe imię. Nadaje się jako winietka przy talerzu, zawieszka albo upominek.',one:'51 min',est:205,grp:'4 pary',pc:249,cols:['#FFFFFF','#00AE42','#FF0013'],nm:'pc',slow:1},
-{id:3581881,pl:'Wyskakująca choinka',o:'Pop-Up Tree by Pork3D.com',u:'https://makerworld.com/en/models/3581881-pop-up-tree-by-pork3d-com',d:'Drukuje się jako płaska moneta, a po wyciągnięciu rozkłada się w choinkę. Efekt „wow” przy stole, jeden kolor. Płyta drukuje się prawie 3 h.',one:'płyta 2 h 44 min',est:164,grp:'płyta',pc:55,cols:['#FFFFFF'],nm:'none',slow:1},
-{id:815420,pl:'Kartka z choinką i prezentami',o:'Christmas Tree Gift Card Kit | Multiple Languages',u:'https://makerworld.com/en/models/815420-christmas-tree-gift-card-kit-multiple-languages',d:'Najpopularniejszy model na tej liście (3825 wydruków): kartka z elementami do wyłamania i złożenia choinki. Na 7 sztuk nie zdążysz, ale jedna dla gospodarzy jest realna.',one:'1 h 27 min',est:350,grp:'4 pary',pc:3825,cols:['#F7D959','#DE4343','#00AE42'],nm:'none',slow:1}
+{id:3468363,t:'spin',pl:'Choinka‑spinner',o:'Christmas Tree Fidget Spinner | Quick Print Toy',u:'https://makerworld.com/en/models/3468363-christmas-tree-fidget-spinner-quick-print-toy',d:'Choinka z gwiazdką, której środek kręci się jak spinner. Jeden kolor, bez AMS, 8 g. Najczęściej drukowany spinner z tych, które znalazłem.',one:'19 min',est:168,grp:'7 osób',pc:8846,c:1,prof:'P1S',fil:['tri','gr']},
+{id:3659568,t:'spin',pl:'7 różnych świątecznych spinnerów',o:'Christmas Fidget Spinners (Grinch, Snowman, Santa…)',u:'https://makerworld.com/en/models/3659568-christmas-fidget-spinners',d:'Osobne profile: bałwan, Mikołaj, piernik, renifer, rękawiczka, skarpeta i Grinch. To dokładnie 7 kształtów, więc każdy gość dostanie inny. Każdy jednokolorowy, 6–8 g.',one:'18–22 min',est:175,grp:'7 osób',pc:805,c:1,prof:'A1 mini',fil:['tri','wh']},
+{id:1990985,t:'spin',pl:'Płyta świątecznych spinnerów',o:'Christmas Fidget Spinners',u:'https://makerworld.com/en/models/1990985-christmas-fidget-spinners',d:'Autor przygotował płyty z wieloma spinnerami naraz. Według opisu 10 sztuk drukuje się w nieco ponad godzinę. To najszybsza droga do 7 prezentów, ale profil jest na X1C, więc na A1 policz trochę dłużej.',one:'płyta 1 h 10–1 h 25',est:100,grp:'płyta, ok. 10 szt.',pc:1106,c:1,prof:'X1C',fil:['tri','wh']},
+{id:1641520,t:'spin',pl:'Gwiazdka‑fidget, brelok',o:'Star-Shaped Fidget Keychain',u:'https://makerworld.com/en/models/1641520-star-shaped-fidget-keychain',d:'Gwiazda z ruchomymi ramionami do pstrykania, z dziurką na kółko do kluczy. Jeden kolor, 6 g. Bardzo popularna: ponad 22 tys. wydruków.',one:'18 min',est:161,grp:'7 osób',pc:22684,c:1,prof:'P1S',fil:['tri','wh']},
+{id:3444979,t:'orn',pl:'Zawieszki z obracanymi warstwami',o:'Christmas Fidget Ornaments',u:'https://makerworld.com/en/models/3444979-christmas-fidget-ornaments',d:'Dwie choinki i dwie gwiazdy, w których przekręca się zagnieżdżone warstwy. Drukują się od razu złożone, bez podpór. Jeden wydruk daje 4 zawieszki, na wstążkę albo sznurek.',one:'4 szt. w 1 h 1 min',est:132,grp:'8 szt.',pc:2559,c:1,prof:'A1 mini',fil:['tri','wh']},
+{id:833328,t:'orn',pl:'Składana czapka Mikołaja',o:'Collapsible Fidget Santa Hat – Christmas Ornament',u:'https://makerworld.com/en/models/833328-collapsible-fidget-santa-hat-christmas-ornament',d:'Czapka z teleskopowych pierścieni, którą się rozsuwa i składa. Zawieszka i fidget w jednym, 5,7 tys. polubień. Ma gotowy profil dla A1, ale dwa kolory: zamiast czerwieni weź zielony PETG albo Tri‑Color z białym.',one:'41 min',est:184,grp:'4 pary',pc:9476,c:2,prof:'A1',fil:['tri','wh']},
+{id:3601214,t:'orn',pl:'Mini zawieszki: choinka, bombka, śnieżynka',o:'Christmas Keychain Charms',u:'https://makerworld.com/en/models/3601214-christmas-keychain-charms',d:'Pięć małych płaskich wzorów do kluczy albo na choinkę. Nie kręcą się, ale to najszybsza opcja na dokładkę do spinnera.',one:'ok. 10 min',est:105,grp:'7 osób',pc:57,c:1,prof:'',fil:['wh','gr']},
+{id:812528,t:'orn',pl:'Spiralna choinka‑zawieszka',o:'Spiral Christmas Tree Ornament',u:'https://makerworld.com/en/models/812528-spiral-christmas-tree-ornament',d:'Drukowana jedną ścianką w trybie wazy, więc jedwab Tri‑Color mieni się na niej najładniej. 3 g na sztukę.',one:'29 min',est:136,grp:'4 pary',pc:1857,c:1,prof:'',fil:['tri']}
 ];
 const LIM=240;
 const fmt=m=>{const h=Math.floor(m/60),r=m%60;return h?(r?`${h} h ${r} min`:`${h} h`):`${r} min`};
-const nmTag={pc:'<span class="tag pc">Imię w Bambu Studio</span>',web:'<span class="tag web">Imię w przeglądarce</span>',none:'<span class="tag free">Bez imion</span>'};
+const filName={tri:'Tri‑Color silk',wh:'białe PLA',gr:'zielony PETG'};
 let picked=new Set(),filter='all';
-try{picked=new Set(JSON.parse(localStorage.getItem('wig-mw')||'[]'))}catch(e){}
-const show=(m)=>filter==='all'||(filter==='fit'&&m.est<=LIM)||(filter==='rib'&&m.rib)||(filter==='none'&&m.nm==='none')||(filter==='picked'&&picked.has(m.id));
+try{picked=new Set(JSON.parse(localStorage.getItem('wig-fid')||'[]'))}catch(e){}
+const show=(m)=>filter==='all'||(filter===m.t)||(filter==='fit'&&m.est<=LIM&&m.grp!=='4 pary')||(filter==='picked'&&picked.has(m.id));
 const max=Math.max(...M.map(m=>m.est),LIM);
-document.getElementById('chart').innerHTML=[...M].sort((a,b)=>a.est-b.est).map(m=>{const w=m.est/max*100;return `<div class="row"><span title="${m.pl}">${m.pl}${m.grp==='4 pary'?' (4 pary)':''}</span><div class="track"><i class="${m.est>LIM?'slow':''}" style="width:${w}%"></i><div class="limit" style="left:${LIM/max*100}%"></div></div><em>${fmt(m.est)}</em></div>`}).join('');
+document.getElementById('chart').innerHTML=[...M].sort((a,b)=>a.est-b.est).map(m=>{const w=m.est/max*100;return `<div class="row"><span title="${m.pl}">${m.pl} (${m.grp})</span><div class="track"><i class="${m.est>LIM?'slow':''}" style="width:${w}%"></i><div class="limit" style="left:${LIM/max*100}%"></div></div><em>${fmt(m.est)}</em></div>`}).join('');
 const grid=document.getElementById('grid');
 const render=()=>{
  grid.innerHTML=M.filter(show).map(m=>`<article class="card${picked.has(m.id)?' on':''}">
- <div class="top"><div><h3>${m.pl}</h3><p class="orig">${m.o}</p></div><div class="dots">${m.cols.map(c=>`<i style="background:${c}"></i>`).join('')}</div></div>
+ <div class="top"><div><h3>${m.pl}</h3><p class="orig">${m.o}</p></div><div class="dots" title="Polecany filament: ${m.fil.map(f=>filName[f]).join(' albo ')}">${m.fil.map(f=>`<i class="${f}"></i>`).join('')}</div></div>
  <p class="desc">${m.d}</p>
- <div class="stats"><div class="stat"><b>${m.one}</b><span>1 szt. (profil)</span></div><div class="stat"><b>ok. ${fmt(m.est)}</b><span>${m.grp==='płyta'?'jedna płyta':'dla '+m.grp}</span></div></div>
- <div class="tags">${nmTag[m.nm]}${m.rib?'<span class="tag rib">Wstążka w środku</span>':''}<span class="tag">${m.pc.toLocaleString('pl-PL')} wydruków</span>${m.est>LIM?'<span class="tag">nie zmieści się w 4 h</span>':''}</div>
+ <div class="stats"><div class="stat"><b>${m.one}</b><span>1 szt. (profil autora)</span></div><div class="stat"><b>ok. ${fmt(m.est)}</b><span>${m.grp.startsWith('płyta')?m.grp:'dla '+m.grp}</span></div></div>
+ <div class="tags"><span class="tag ${m.t==='spin'?'pc':'free'}">${m.t==='spin'?'Kręci się':'Zawieszka'}</span><span class="tag">${m.c===1?'1 kolor':'2 kolory'}</span>${m.prof?`<span class="tag">profil: ${m.prof}</span>`:''}<span class="tag">${m.pc.toLocaleString('pl-PL')} wydruków</span></div>
+ <p class="orig">Polecam: ${m.fil.map(f=>filName[f]).join(' albo ')}</p>
  <div class="acts"><a href="${m.u}" target="_blank" rel="noopener">Zdjęcia i model</a><button id="pick-${m.id}" data-id="${m.id}" aria-pressed="${picked.has(m.id)}">${picked.has(m.id)?'Wybrane ✓':'Wybieram'}</button></div></article>`).join('')||'<p class="desc">Nic tu jeszcze nie ma. Zaznacz modele przyciskiem „Wybieram”.</p>';
  const tot=M.filter(m=>picked.has(m.id)).reduce((a,m)=>a+m.est,0),n=picked.size;
  const fill=document.getElementById('fill');
  fill.style.width=Math.min(100,tot/LIM*100)+'%';fill.classList.toggle('over',tot>LIM);
  document.getElementById('sum').textContent=n?`Wybrane: ${n} · łącznie ok. ${fmt(tot)} druku · ${tot<=LIM?'zostaje '+fmt(LIM-tot)+' z 4 h':'za dużo o '+fmt(tot-LIM)+', wybierz mniej'}`:'Nic nie wybrano. Zaznacz modele przyciskiem „Wybieram”.';
 };
-grid.addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;const id=+b.dataset.id;picked.has(id)?picked.delete(id):picked.add(id);try{localStorage.setItem('wig-mw',JSON.stringify([...picked]))}catch(e){}render();document.getElementById('pick-'+id)?.focus()});
+grid.addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;const id=+b.dataset.id;picked.has(id)?picked.delete(id):picked.add(id);try{localStorage.setItem('wig-fid',JSON.stringify([...picked]))}catch(e){}render();document.getElementById('pick-'+id)?.focus()});
 document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;for(const x of document.querySelectorAll('#filters button'))x.setAttribute('aria-pressed',x===b);render()});
 render();
 }
